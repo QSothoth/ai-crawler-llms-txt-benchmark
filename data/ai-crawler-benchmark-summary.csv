@@ -1,0 +1,502 @@
+domain,sector,allows_ai_search,blocks_ai_training,has_llms_txt,report_url
+openai.com,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/openai.com/
+anthropic.com,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/anthropic.com/
+perplexity.ai,AI & LLM Platforms,true,false,,https://clawdecade.com/check/perplexity.ai/
+huggingface.co,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/huggingface.co/
+mistral.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/mistral.ai/
+cohere.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/cohere.com/
+cursor.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/cursor.com/
+replicate.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/replicate.com/
+together.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/together.ai/
+langchain.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/langchain.com/
+deepmind.google,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/deepmind.google/
+x.ai,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/x.ai/
+groq.com,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/groq.com/
+fireworks.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/fireworks.ai/
+elevenlabs.io,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/elevenlabs.io/
+runwayml.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/runwayml.com/
+stability.ai,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/stability.ai/
+llamaindex.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/llamaindex.ai/
+pinecone.io,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/pinecone.io/
+modal.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/modal.com/
+midjourney.com,AI & LLM Platforms,,,,https://clawdecade.com/check/midjourney.com/
+chatgpt.com,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/chatgpt.com/
+claude.ai,AI & LLM Platforms,false,true,false,https://clawdecade.com/check/claude.ai/
+ai.google.dev,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/ai.google.dev/
+gemini.google.com,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/gemini.google.com/
+meta.ai,AI & LLM Platforms,false,true,,https://clawdecade.com/check/meta.ai/
+deepseek.com,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/deepseek.com/
+qwen.ai,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/qwen.ai/
+grok.com,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/grok.com/
+ollama.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/ollama.com/
+openrouter.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/openrouter.ai/
+poe.com,AI & LLM Platforms,false,false,false,https://clawdecade.com/check/poe.com/
+you.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/you.com/
+phind.com,AI & LLM Platforms,,,,https://clawdecade.com/check/phind.com/
+character.ai,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/character.ai/
+pi.ai,AI & LLM Platforms,,,,https://clawdecade.com/check/pi.ai/
+inflection.ai,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/inflection.ai/
+ai21.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/ai21.com/
+aleph-alpha.com,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/aleph-alpha.com/
+nvidia.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/nvidia.com/
+lmstudio.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/lmstudio.ai/
+vllm.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/vllm.ai/
+pytorch.org,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/pytorch.org/
+tensorflow.org,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/tensorflow.org/
+keras.io,AI & LLM Platforms,,,false,https://clawdecade.com/check/keras.io/
+scikit-learn.org,AI & LLM Platforms,,,false,https://clawdecade.com/check/scikit-learn.org/
+kaggle.com,AI & LLM Platforms,,,true,https://clawdecade.com/check/kaggle.com/
+wandb.ai,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/wandb.ai/
+mlflow.org,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/mlflow.org/
+databricks.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/databricks.com/
+scale.com,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/scale.com/
+labelbox.com,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/labelbox.com/
+roboflow.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/roboflow.com/
+deepgram.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/deepgram.com/
+assemblyai.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/assemblyai.com/
+speechmatics.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/speechmatics.com/
+synthesia.io,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/synthesia.io/
+heygen.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/heygen.com/
+descript.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/descript.com/
+suno.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/suno.com/
+udio.com,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/udio.com/
+pika.art,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/pika.art/
+lumalabs.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/lumalabs.ai/
+leonardo.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/leonardo.ai/
+ideogram.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/ideogram.ai/
+blackforestlabs.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/blackforestlabs.ai/
+fal.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/fal.ai/
+remove.bg,AI & LLM Platforms,false,false,false,https://clawdecade.com/check/remove.bg/
+photoroom.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/photoroom.com/
+krea.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/krea.ai/
+jasper.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/jasper.ai/
+copy.ai,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/copy.ai/
+writesonic.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/writesonic.com/
+grammarly.com,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/grammarly.com/
+deepl.com,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/deepl.com/
+quillbot.com,AI & LLM Platforms,,,,https://clawdecade.com/check/quillbot.com/
+gamma.app,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/gamma.app/
+otter.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/otter.ai/
+fireflies.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/fireflies.ai/
+beautiful.ai,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/beautiful.ai/
+replit.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/replit.com/
+lovable.dev,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/lovable.dev/
+bolt.new,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/bolt.new/
+v0.dev,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/v0.dev/
+windsurf.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/windsurf.com/
+tabnine.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/tabnine.com/
+sourcegraph.com,AI & LLM Platforms,false,true,false,https://clawdecade.com/check/sourcegraph.com/
+devin.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/devin.ai/
+aider.chat,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/aider.chat/
+continue.dev,AI & LLM Platforms,,,false,https://clawdecade.com/check/continue.dev/
+dify.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/dify.ai/
+crewai.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/crewai.com/
+langfuse.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/langfuse.com/
+flowiseai.com,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/flowiseai.com/
+weaviate.io,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/weaviate.io/
+qdrant.tech,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/qdrant.tech/
+milvus.io,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/milvus.io/
+trychroma.com,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/trychroma.com/
+cerebras.ai,AI & LLM Platforms,true,false,false,https://clawdecade.com/check/cerebras.ai/
+sambanova.ai,AI & LLM Platforms,true,false,true,https://clawdecade.com/check/sambanova.ai/
+github.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/github.com/
+vercel.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/vercel.com/
+nextjs.org,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/nextjs.org/
+docs.astro.build,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/docs.astro.build/
+nuxt.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/nuxt.com/
+svelte.dev,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/svelte.dev/
+shopify.dev,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/shopify.dev/
+developer.mozilla.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/developer.mozilla.org/
+djangoproject.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/djangoproject.com/
+laravel.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/laravel.com/
+react.dev,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/react.dev/
+typescriptlang.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/typescriptlang.org/
+nodejs.org,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/nodejs.org/
+python.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/python.org/
+rust-lang.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/rust-lang.org/
+go.dev,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/go.dev/
+tailwindcss.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/tailwindcss.com/
+vite.dev,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/vite.dev/
+prisma.io,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/prisma.io/
+graphql.org,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/graphql.org/
+cloudflare.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/cloudflare.com/
+stripe.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/stripe.com/
+supabase.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/supabase.com/
+fly.io,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/fly.io/
+render.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/render.com/
+digitalocean.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/digitalocean.com/
+fastly.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/fastly.com/
+netlify.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/netlify.com/
+docker.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/docker.com/
+tailscale.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/tailscale.com/
+aws.amazon.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/aws.amazon.com/
+cloud.google.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/cloud.google.com/
+azure.microsoft.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/azure.microsoft.com/
+heroku.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/heroku.com/
+railway.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/railway.com/
+planetscale.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/planetscale.com/
+neon.tech,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/neon.tech/
+upstash.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/upstash.com/
+turso.tech,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/turso.tech/
+hashicorp.com,Developer Docs & Cloud Infra,,,,https://clawdecade.com/check/hashicorp.com/
+docs.aws.amazon.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/docs.aws.amazon.com/
+docs.github.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/docs.github.com/
+developers.cloudflare.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/developers.cloudflare.com/
+learn.microsoft.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/learn.microsoft.com/
+developers.google.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/developers.google.com/
+developer.apple.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/developer.apple.com/
+developer.android.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/developer.android.com/
+docs.docker.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/docs.docker.com/
+kubernetes.io,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/kubernetes.io/
+gitlab.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/gitlab.com/
+bitbucket.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/bitbucket.org/
+npmjs.com,Developer Docs & Cloud Infra,,,,https://clawdecade.com/check/npmjs.com/
+pypi.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/pypi.org/
+rubygems.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/rubygems.org/
+crates.io,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/crates.io/
+packagist.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/packagist.org/
+maven.apache.org,Developer Docs & Cloud Infra,,,false,https://clawdecade.com/check/maven.apache.org/
+gradle.org,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/gradle.org/
+jenkins.io,Developer Docs & Cloud Infra,,,false,https://clawdecade.com/check/jenkins.io/
+circleci.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/circleci.com/
+redis.io,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/redis.io/
+postgresql.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/postgresql.org/
+mysql.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/mysql.com/
+mongodb.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/mongodb.com/
+elastic.co,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/elastic.co/
+sqlite.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/sqlite.org/
+cockroachlabs.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/cockroachlabs.com/
+clickhouse.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/clickhouse.com/
+snowflake.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/snowflake.com/
+confluent.io,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/confluent.io/
+apache.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/apache.org/
+nginx.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/nginx.org/
+ubuntu.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/ubuntu.com/
+debian.org,Developer Docs & Cloud Infra,,,false,https://clawdecade.com/check/debian.org/
+redhat.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/redhat.com/
+linuxfoundation.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/linuxfoundation.org/
+opensuse.org,Developer Docs & Cloud Infra,,,false,https://clawdecade.com/check/opensuse.org/
+archlinux.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/archlinux.org/
+freebsd.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/freebsd.org/
+openssl.org,Developer Docs & Cloud Infra,false,true,false,https://clawdecade.com/check/openssl.org/
+angular.dev,Developer Docs & Cloud Infra,,,false,https://clawdecade.com/check/angular.dev/
+vuejs.org,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/vuejs.org/
+deno.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/deno.com/
+bun.sh,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/bun.sh/
+expressjs.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/expressjs.com/
+spring.io,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/spring.io/
+kotlinlang.org,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/kotlinlang.org/
+swift.org,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/swift.org/
+ruby-lang.org,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/ruby-lang.org/
+php.net,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/php.net/
+oracle.com,Developer Docs & Cloud Infra,,,,https://clawdecade.com/check/oracle.com/
+ibm.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/ibm.com/
+akamai.com,Developer Docs & Cloud Infra,,,,https://clawdecade.com/check/akamai.com/
+linode.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/linode.com/
+hetzner.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/hetzner.com/
+ovhcloud.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/ovhcloud.com/
+vultr.com,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/vultr.com/
+grafana.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/grafana.com/
+terraform.io,Developer Docs & Cloud Infra,true,false,false,https://clawdecade.com/check/terraform.io/
+ansible.com,Developer Docs & Cloud Infra,true,false,true,https://clawdecade.com/check/ansible.com/
+linear.app,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/linear.app/
+notion.so,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/notion.so/
+figma.com,B2B SaaS & Marketing,true,true,false,https://clawdecade.com/check/figma.com/
+cal.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/cal.com/
+posthog.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/posthog.com/
+sentry.io,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/sentry.io/
+datadoghq.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/datadoghq.com/
+hubspot.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/hubspot.com/
+intercom.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/intercom.com/
+zapier.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/zapier.com/
+slack.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/slack.com/
+atlassian.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/atlassian.com/
+salesforce.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/salesforce.com/
+airtable.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/airtable.com/
+webflow.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/webflow.com/
+ahrefs.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/ahrefs.com/
+semrush.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/semrush.com/
+mailchimp.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/mailchimp.com/
+zendesk.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/zendesk.com/
+asana.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/asana.com/
+monday.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/monday.com/
+clickup.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/clickup.com/
+trello.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/trello.com/
+miro.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/miro.com/
+basecamp.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/basecamp.com/
+wrike.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/wrike.com/
+smartsheet.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/smartsheet.com/
+todoist.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/todoist.com/
+teamwork.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/teamwork.com/
+zoom.us,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/zoom.us/
+dropbox.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/dropbox.com/
+box.com,B2B SaaS & Marketing,true,false,,https://clawdecade.com/check/box.com/
+docusign.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/docusign.com/
+adobe.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/adobe.com/
+canva.com,B2B SaaS & Marketing,true,true,false,https://clawdecade.com/check/canva.com/
+loom.com,B2B SaaS & Marketing,true,true,true,https://clawdecade.com/check/loom.com/
+calendly.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/calendly.com/
+typeform.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/typeform.com/
+surveymonkey.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/surveymonkey.com/
+pipedrive.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/pipedrive.com/
+freshworks.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/freshworks.com/
+zoho.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/zoho.com/
+servicenow.com,B2B SaaS & Marketing,,,,https://clawdecade.com/check/servicenow.com/
+sap.com,B2B SaaS & Marketing,true,false,,https://clawdecade.com/check/sap.com/
+workday.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/workday.com/
+intuit.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/intuit.com/
+xero.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/xero.com/
+gusto.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/gusto.com/
+rippling.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/rippling.com/
+klaviyo.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/klaviyo.com/
+brevo.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/brevo.com/
+constantcontact.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/constantcontact.com/
+activecampaign.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/activecampaign.com/
+getresponse.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/getresponse.com/
+campaignmonitor.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/campaignmonitor.com/
+mailerlite.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/mailerlite.com/
+convertkit.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/convertkit.com/
+sendgrid.com,B2B SaaS & Marketing,true,false,,https://clawdecade.com/check/sendgrid.com/
+mailgun.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/mailgun.com/
+twilio.com,B2B SaaS & Marketing,true,false,,https://clawdecade.com/check/twilio.com/
+segment.com,B2B SaaS & Marketing,true,false,,https://clawdecade.com/check/segment.com/
+amplitude.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/amplitude.com/
+mixpanel.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/mixpanel.com/
+hotjar.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/hotjar.com/
+heap.io,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/heap.io/
+fullstory.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/fullstory.com/
+optimizely.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/optimizely.com/
+vwo.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/vwo.com/
+unbounce.com,B2B SaaS & Marketing,,,,https://clawdecade.com/check/unbounce.com/
+moz.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/moz.com/
+similarweb.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/similarweb.com/
+screamingfrog.co.uk,B2B SaaS & Marketing,,,,https://clawdecade.com/check/screamingfrog.co.uk/
+surferseo.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/surferseo.com/
+seranking.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/seranking.com/
+hootsuite.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/hootsuite.com/
+buffer.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/buffer.com/
+sproutsocial.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/sproutsocial.com/
+brandwatch.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/brandwatch.com/
+later.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/later.com/
+wix.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/wix.com/
+squarespace.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/squarespace.com/
+wordpress.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/wordpress.com/
+framer.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/framer.com/
+contentful.com,B2B SaaS & Marketing,,,,https://clawdecade.com/check/contentful.com/
+sanity.io,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/sanity.io/
+ghost.org,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/ghost.org/
+mural.co,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/mural.co/
+wixstudio.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/wixstudio.com/
+hubstaff.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/hubstaff.com/
+okta.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/okta.com/
+auth0.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/auth0.com/
+1password.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/1password.com/
+bitwarden.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/bitwarden.com/
+lastpass.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/lastpass.com/
+cloudinary.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/cloudinary.com/
+algolia.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/algolia.com/
+pagerduty.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/pagerduty.com/
+newrelic.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/newrelic.com/
+splunk.com,B2B SaaS & Marketing,true,false,false,https://clawdecade.com/check/splunk.com/
+bamboohr.com,B2B SaaS & Marketing,true,false,true,https://clawdecade.com/check/bamboohr.com/
+wikipedia.org,News, Media & Publishing,true,false,false,https://clawdecade.com/check/wikipedia.org/
+bbc.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/bbc.com/
+reuters.com,News, Media & Publishing,true,true,,https://clawdecade.com/check/reuters.com/
+theguardian.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/theguardian.com/
+nytimes.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/nytimes.com/
+stackoverflow.com,News, Media & Publishing,,,false,https://clawdecade.com/check/stackoverflow.com/
+arxiv.org,News, Media & Publishing,true,false,false,https://clawdecade.com/check/arxiv.org/
+ietf.org,News, Media & Publishing,true,false,false,https://clawdecade.com/check/ietf.org/
+w3.org,News, Media & Publishing,true,false,false,https://clawdecade.com/check/w3.org/
+mozilla.org,News, Media & Publishing,true,false,false,https://clawdecade.com/check/mozilla.org/
+techcrunch.com,News, Media & Publishing,true,true,false,https://clawdecade.com/check/techcrunch.com/
+theverge.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/theverge.com/
+wired.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/wired.com/
+arstechnica.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/arstechnica.com/
+forbes.com,News, Media & Publishing,true,true,false,https://clawdecade.com/check/forbes.com/
+bloomberg.com,News, Media & Publishing,true,true,true,https://clawdecade.com/check/bloomberg.com/
+ft.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/ft.com/
+economist.com,News, Media & Publishing,false,true,,https://clawdecade.com/check/economist.com/
+nature.com,News, Media & Publishing,true,true,false,https://clawdecade.com/check/nature.com/
+github.blog,News, Media & Publishing,true,false,false,https://clawdecade.com/check/github.blog/
+substack.com,News, Media & Publishing,true,false,true,https://clawdecade.com/check/substack.com/
+medium.com,News, Media & Publishing,true,true,,https://clawdecade.com/check/medium.com/
+cnn.com,News, Media & Publishing,,,,https://clawdecade.com/check/cnn.com/
+apnews.com,News, Media & Publishing,true,true,false,https://clawdecade.com/check/apnews.com/
+washingtonpost.com,News, Media & Publishing,,,,https://clawdecade.com/check/washingtonpost.com/
+wsj.com,News, Media & Publishing,true,false,,https://clawdecade.com/check/wsj.com/
+nbcnews.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/nbcnews.com/
+abcnews.go.com,News, Media & Publishing,true,true,false,https://clawdecade.com/check/abcnews.go.com/
+cbsnews.com,News, Media & Publishing,true,true,false,https://clawdecade.com/check/cbsnews.com/
+usatoday.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/usatoday.com/
+npr.org,News, Media & Publishing,,,,https://clawdecade.com/check/npr.org/
+time.com,News, Media & Publishing,true,false,true,https://clawdecade.com/check/time.com/
+newsweek.com,News, Media & Publishing,true,true,false,https://clawdecade.com/check/newsweek.com/
+theatlantic.com,News, Media & Publishing,true,false,,https://clawdecade.com/check/theatlantic.com/
+newyorker.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/newyorker.com/
+vox.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/vox.com/
+politico.com,News, Media & Publishing,,,,https://clawdecade.com/check/politico.com/
+axios.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/axios.com/
+thehill.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/thehill.com/
+slate.com,News, Media & Publishing,true,true,false,https://clawdecade.com/check/slate.com/
+cnbc.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/cnbc.com/
+marketwatch.com,News, Media & Publishing,true,false,,https://clawdecade.com/check/marketwatch.com/
+barrons.com,News, Media & Publishing,true,false,,https://clawdecade.com/check/barrons.com/
+fortune.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/fortune.com/
+businessinsider.com,News, Media & Publishing,true,true,false,https://clawdecade.com/check/businessinsider.com/
+investopedia.com,News, Media & Publishing,true,false,,https://clawdecade.com/check/investopedia.com/
+fastcompany.com,News, Media & Publishing,true,true,,https://clawdecade.com/check/fastcompany.com/
+inc.com,News, Media & Publishing,true,true,,https://clawdecade.com/check/inc.com/
+hbr.org,News, Media & Publishing,true,true,false,https://clawdecade.com/check/hbr.org/
+morningstar.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/morningstar.com/
+bbc.co.uk,News, Media & Publishing,false,true,false,https://clawdecade.com/check/bbc.co.uk/
+independent.co.uk,News, Media & Publishing,true,false,false,https://clawdecade.com/check/independent.co.uk/
+telegraph.co.uk,News, Media & Publishing,false,true,false,https://clawdecade.com/check/telegraph.co.uk/
+thetimes.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/thetimes.com/
+sky.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/sky.com/
+aljazeera.com,News, Media & Publishing,true,true,false,https://clawdecade.com/check/aljazeera.com/
+dw.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/dw.com/
+france24.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/france24.com/
+euronews.com,News, Media & Publishing,true,true,false,https://clawdecade.com/check/euronews.com/
+politico.eu,News, Media & Publishing,false,true,false,https://clawdecade.com/check/politico.eu/
+lemonde.fr,News, Media & Publishing,true,false,false,https://clawdecade.com/check/lemonde.fr/
+lefigaro.fr,News, Media & Publishing,true,false,false,https://clawdecade.com/check/lefigaro.fr/
+spiegel.de,News, Media & Publishing,false,true,false,https://clawdecade.com/check/spiegel.de/
+zeit.de,News, Media & Publishing,false,true,,https://clawdecade.com/check/zeit.de/
+elpais.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/elpais.com/
+elmundo.es,News, Media & Publishing,false,true,false,https://clawdecade.com/check/elmundo.es/
+corriere.it,News, Media & Publishing,false,true,false,https://clawdecade.com/check/corriere.it/
+repubblica.it,News, Media & Publishing,true,true,true,https://clawdecade.com/check/repubblica.it/
+abc.net.au,News, Media & Publishing,true,true,false,https://clawdecade.com/check/abc.net.au/
+smh.com.au,News, Media & Publishing,false,true,false,https://clawdecade.com/check/smh.com.au/
+cbc.ca,News, Media & Publishing,,,,https://clawdecade.com/check/cbc.ca/
+theglobeandmail.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/theglobeandmail.com/
+ctvnews.ca,News, Media & Publishing,false,true,false,https://clawdecade.com/check/ctvnews.ca/
+scmp.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/scmp.com/
+japantimes.co.jp,News, Media & Publishing,true,false,false,https://clawdecade.com/check/japantimes.co.jp/
+nikkei.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/nikkei.com/
+straitstimes.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/straitstimes.com/
+thehindu.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/thehindu.com/
+indianexpress.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/indianexpress.com/
+ndtv.com,News, Media & Publishing,,,,https://clawdecade.com/check/ndtv.com/
+engadget.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/engadget.com/
+cnet.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/cnet.com/
+zdnet.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/zdnet.com/
+mashable.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/mashable.com/
+gizmodo.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/gizmodo.com/
+tomshardware.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/tomshardware.com/
+pcmag.com,News, Media & Publishing,,,,https://clawdecade.com/check/pcmag.com/
+venturebeat.com,News, Media & Publishing,true,false,,https://clawdecade.com/check/venturebeat.com/
+thenextweb.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/thenextweb.com/
+9to5mac.com,News, Media & Publishing,true,true,false,https://clawdecade.com/check/9to5mac.com/
+science.org,News, Media & Publishing,true,true,,https://clawdecade.com/check/science.org/
+scientificamerican.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/scientificamerican.com/
+nationalgeographic.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/nationalgeographic.com/
+smithsonianmag.com,News, Media & Publishing,,,false,https://clawdecade.com/check/smithsonianmag.com/
+newscientist.com,News, Media & Publishing,false,true,false,https://clawdecade.com/check/newscientist.com/
+sciencedaily.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/sciencedaily.com/
+britannica.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/britannica.com/
+livescience.com,News, Media & Publishing,true,false,false,https://clawdecade.com/check/livescience.com/
+technologyreview.com,News, Media & Publishing,true,true,false,https://clawdecade.com/check/technologyreview.com/
+quantamagazine.org,News, Media & Publishing,true,false,false,https://clawdecade.com/check/quantamagazine.org/
+amazon.com,E-commerce & Marketplaces,false,true,false,https://clawdecade.com/check/amazon.com/
+shopify.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/shopify.com/
+airbnb.com,E-commerce & Marketplaces,true,true,false,https://clawdecade.com/check/airbnb.com/
+booking.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/booking.com/
+etsy.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/etsy.com/
+ebay.com,E-commerce & Marketplaces,true,true,false,https://clawdecade.com/check/ebay.com/
+doordash.com,E-commerce & Marketplaces,true,false,,https://clawdecade.com/check/doordash.com/
+walmart.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/walmart.com/
+target.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/target.com/
+costco.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/costco.com/
+aliexpress.com,E-commerce & Marketplaces,true,true,false,https://clawdecade.com/check/aliexpress.com/
+alibaba.com,E-commerce & Marketplaces,true,true,false,https://clawdecade.com/check/alibaba.com/
+temu.com,E-commerce & Marketplaces,,,false,https://clawdecade.com/check/temu.com/
+rakuten.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/rakuten.com/
+mercadolibre.com,E-commerce & Marketplaces,true,true,false,https://clawdecade.com/check/mercadolibre.com/
+flipkart.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/flipkart.com/
+shopee.com,E-commerce & Marketplaces,,,false,https://clawdecade.com/check/shopee.com/
+lazada.com,E-commerce & Marketplaces,,,false,https://clawdecade.com/check/lazada.com/
+jd.com,E-commerce & Marketplaces,,,false,https://clawdecade.com/check/jd.com/
+taobao.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/taobao.com/
+bestbuy.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/bestbuy.com/
+newegg.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/newegg.com/
+bhphotovideo.com,E-commerce & Marketplaces,true,false,,https://clawdecade.com/check/bhphotovideo.com/
+adorama.com,E-commerce & Marketplaces,true,false,,https://clawdecade.com/check/adorama.com/
+microcenter.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/microcenter.com/
+dell.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/dell.com/
+hp.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/hp.com/
+lenovo.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/lenovo.com/
+apple.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/apple.com/
+samsung.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/samsung.com/
+homedepot.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/homedepot.com/
+lowes.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/lowes.com/
+ikea.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/ikea.com/
+wayfair.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/wayfair.com/
+overstock.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/overstock.com/
+westelm.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/westelm.com/
+crateandbarrel.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/crateandbarrel.com/
+potterybarn.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/potterybarn.com/
+williams-sonoma.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/williams-sonoma.com/
+chewy.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/chewy.com/
+nike.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/nike.com/
+adidas.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/adidas.com/
+puma.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/puma.com/
+underarmour.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/underarmour.com/
+lululemon.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/lululemon.com/
+gymshark.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/gymshark.com/
+rei.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/rei.com/
+patagonia.com,E-commerce & Marketplaces,,,false,https://clawdecade.com/check/patagonia.com/
+thenorthface.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/thenorthface.com/
+decathlon.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/decathlon.com/
+zara.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/zara.com/
+hm.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/hm.com/
+uniqlo.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/uniqlo.com/
+asos.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/asos.com/
+nordstrom.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/nordstrom.com/
+macys.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/macys.com/
+kohls.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/kohls.com/
+gap.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/gap.com/
+levis.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/levis.com/
+zappos.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/zappos.com/
+sephora.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/sephora.com/
+ulta.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/ulta.com/
+cvs.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/cvs.com/
+walgreens.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/walgreens.com/
+iherb.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/iherb.com/
+kroger.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/kroger.com/
+wholefoodsmarket.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/wholefoodsmarket.com/
+instacart.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/instacart.com/
+ubereats.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/ubereats.com/
+grubhub.com,E-commerce & Marketplaces,,,false,https://clawdecade.com/check/grubhub.com/
+expedia.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/expedia.com/
+hotels.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/hotels.com/
+agoda.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/agoda.com/
+trip.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/trip.com/
+tripadvisor.com,E-commerce & Marketplaces,true,true,,https://clawdecade.com/check/tripadvisor.com/
+kayak.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/kayak.com/
+skyscanner.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/skyscanner.com/
+vrbo.com,E-commerce & Marketplaces,true,false,,https://clawdecade.com/check/vrbo.com/
+priceline.com,E-commerce & Marketplaces,true,false,,https://clawdecade.com/check/priceline.com/
+travelocity.com,E-commerce & Marketplaces,true,false,,https://clawdecade.com/check/travelocity.com/
+ticketmaster.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/ticketmaster.com/
+stubhub.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/stubhub.com/
+eventbrite.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/eventbrite.com/
+viagogo.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/viagogo.com/
+fiverr.com,E-commerce & Marketplaces,true,false,,https://clawdecade.com/check/fiverr.com/
+upwork.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/upwork.com/
+freelancer.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/freelancer.com/
+udemy.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/udemy.com/
+coursera.org,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/coursera.org/
+skillshare.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/skillshare.com/
+poshmark.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/poshmark.com/
+depop.com,E-commerce & Marketplaces,,,,https://clawdecade.com/check/depop.com/
+vinted.com,E-commerce & Marketplaces,true,true,false,https://clawdecade.com/check/vinted.com/
+mercari.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/mercari.com/
+stockx.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/stockx.com/
+goat.com,E-commerce & Marketplaces,true,false,false,https://clawdecade.com/check/goat.com/
+redbubble.com,E-commerce & Marketplaces,true,false,,https://clawdecade.com/check/redbubble.com/
+gumroad.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/gumroad.com/
+bigcommerce.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/bigcommerce.com/
+woocommerce.com,E-commerce & Marketplaces,true,false,true,https://clawdecade.com/check/woocommerce.com/
+example.invalid,_canary_verification,,,,https://clawdecade.com/check/example.invalid/
