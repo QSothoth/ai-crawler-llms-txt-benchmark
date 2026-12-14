@@ -1,86 +1,58 @@
-# 2026 AI Crawler, Content-Signal & llms.txt 50-Domain Empirical Benchmark Dataset
-
-Open CC-BY-4.0 dataset and reproducible research findings from [**Clawdecade**](https://clawdecade.com/benchmarks/ai-crawler-llms-txt-adoption/).
-
-- **Interactive Report & Per-Domain Live Re-Audit**: https://clawdecade.com/benchmarks/ai-crawler-llms-txt-adoption/
-- **Structured JSON**: [`data/ai-crawler-benchmark-2026-12.json`](./data/ai-crawler-benchmark-2026-12.json) (also hosted at https://clawdecade.com/data/ai-crawler-benchmark.json)
-- **CSV Export**: [`data/ai-crawler-benchmark-2026-12.csv`](./data/ai-crawler-benchmark-2026-12.csv)
-- **CLI & GitHub Action**: https://github.com/QSothoth/clawdecade-cli (`npx clawdecade <url>`)
-
+---
+license: cc-by-4.0
+task_categories:
+  - text-classification
+  - tabular-classification
+tags:
+  - robots-txt
+  - llms-txt
+  - ai-crawlers
+  - technical-seo
+  - geo
+  - web-governance
+pretty_name: 500-Domain AI Search vs. Training Crawler & llms.txt Benchmark (2026 Q4)
+size_categories:
+  - n<1K
 ---
 
-Most discussions around `robots.txt` for AI crawlers and `/llms.txt` rely on vendor blog posts rather than checking what production infrastructure actually returns over HTTPS.
+# 500-Domain AI Search vs. Training Crawler & `/llms.txt` Benchmark (2026 Q4)
 
-On **December 7, 2026**, we ran a live HTTP audit across **50 public domains** spanning five sectors (10 AI Labs, 10 Developer Frameworks & Docs, 10 Cloud & Edge Infrastructure providers, 10 B2B SaaS engineering tools, and 10 Global Media & Standards organizations) using [Clawdecade's open HTTP readiness auditor](https://clawdecade.com/).
+Empirical HTTP audit of **500 high-visibility public domains** across 5 balanced industry sectors (`100` domains per sector), measuring how production websites govern AI search citation crawlers (`OAI-SearchBot`, `Claude-SearchBot`, `PerplexityBot`, `Googlebot`, `Bingbot`) versus foundation-model training crawlers (`GPTBot`, `ClaudeBot`, `Google-Extended`, `Applebot-Extended`, `CCBot`), Cloudflare `Content-Signal` directives, and root `/llms.txt` files.
 
-For each domain, we fetched `/`, `/robots.txt`, and `/llms.txt`, parsed RFC 9309 longest-match crawler groups across [22 documented AI and search crawler tokens](https://clawdecade.com/crawlers/), inspected `Content-Signal` directives, and validated `/llms.txt` Markdown structure against `llmstxt.org`.
+- **Full interactive benchmark & methodology:** [https://clawdecade.com/benchmarks/ai-crawler-llms-txt-adoption/](https://clawdecade.com/benchmarks/ai-crawler-llms-txt-adoption/)
+- **Browse all 500 per-domain 22-crawler reports & timelines:** [https://clawdecade.com/check/](https://clawdecade.com/check/) (each row's `report_url` links directly to `https://clawdecade.com/check/<domain>/`)
+- **Run a live audit on any domain (free, zero login):** [https://clawdecade.com/](https://clawdecade.com/)
+- **CLI & GitHub Action (`npx clawdecade <url>`):** [https://github.com/QSothoth/clawdecade-cli](https://github.com/QSothoth/clawdecade-cli)
+- **Model AI search visibility TCO across 8 platforms:** [https://clawdecade.com/tools/ai-visibility-tco-calculator/](https://clawdecade.com/tools/ai-visibility-tco-calculator/)
 
-Full dataset + live re-audit links: **[2026 AI Crawler, Content-Signal & `llms.txt` 50-Site Benchmark](https://clawdecade.com/benchmarks/ai-crawler-llms-txt-adoption/)** ([raw JSON](https://clawdecade.com/data/ai-crawler-benchmark.json)).
+## Summary Results (`n = 500`, verified Dec 12, 2026)
 
----
+| Sector (`n = 100` each) | Allows AI Search | Blocks AI Training | Clean Split (`Search=Yes`, `Train=Blocked`) | Serves `/llms.txt` |
+| :--- | :---: | :---: | :---: | :---: |
+| **B2B SaaS & Marketing** | 96 (`96.0%`) | 3 (`3.0%`) | 3 (`3.0%`) | **67 (`67.0%`)** |
+| **AI & LLM Platforms** | 87 (`87.0%`) | 3 (`3.0%`) | 0 (`0.0%`) | **58 (`58.0%`)** |
+| **Developer Docs & Cloud Infra** | 90 (`90.0%`) | 1 (`1.0%`) | 0 (`0.0%`) | **49 (`49.0%`)** |
+| **E-commerce & Marketplaces** | 71 (`71.0%`) | 8 (`8.0%`) | 7 (`7.0%`) | **21 (`21.0%`)** |
+| **News, Media & Publishing** | 65 (`65.0%`) | **48 (`48.0%`)** | **22 (`22.0%`)** | **4 (`4.0%`)** |
+| **Overall (`n = 500`)** | **409 (`81.8%`)** | **63 (`12.6%`)** | **32 (`6.4%`)** | **199 (`39.8%`)** |
 
-## Finding 1: Root `/llms.txt` crossed 56% adoption overall — and 90% in Cloud Infrastructure
+### Key Findings
 
-Out of 50 domains, **28 (56%)** returned HTTP 200 with a valid Markdown `/llms.txt` containing a required `# H1` header:
+1. **Only `6.4%` (`32 / 500`) cleanly allow AI search citation bots while blocking foundation-model training crawlers** — almost as many (`31 / 500`, including `26` news publishers) block AI search and training together.
+2. **`/llms.txt` adoption is `39.8%` overall (`199 / 500`), polarized `16.8x` by sector:** `67%` of B2B SaaS & Marketing and `58%` of AI & LLM Platforms serve `/llms.txt`, versus `4%` of News, Media & Publishing.
+3. **News & Media accounts for `76.2%` (`48 / 63`) of all training-crawler blocks** in the 500-domain benchmark, while `97%–99%` of B2B SaaS, AI labs, and Developer Docs leave training crawlers unblocked.
 
-| Sector | Audited | Valid `/llms.txt` | Disallows `GPTBot` | Disallows `ClaudeBot` | Emits `Content-Signal` |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| **Cloud & Edge Infrastructure** | 10 | **9 / 10 (90%)** | 0 / 10 | 0 / 10 | 5 / 10 (0 `ai-train=no`) |
-| **B2B SaaS & Engineering** | 10 | **8 / 10 (80%)** | 1 / 10 | 1 / 10 | 3 / 10 (1 `ai-train=no`) |
-| **Developer Frameworks & Docs** | 10 | **6 / 10 (60%)** | 0 / 10 | 0 / 10 | 2 / 10 (0 `ai-train=no`) |
-| **AI Labs & Agents** | 10 | **5 / 10 (50%)** | 0 / 10 | 0 / 10 | 1 / 10 (1 `ai-train=no`) |
-| **Media, Standards & Reference** | 10 | **0 / 10 (0%)** | 3 / 10 | 4 / 10 | 0 / 10 |
+## Files & Schema
 
-Two details stood out:
-- `cloudflare.com` (90 curated links), `stripe.com`, `vercel.com`, `github.com`, `supabase.com`, `linear.app`, `notion.so`, `posthog.com`, `sentry.io`, `datadoghq.com`, `mistral.ai`, `cohere.com`, `cursor.com`, `replicate.com`, and `together.ai` all serve valid root `/llms.txt` files.
-- Ironically, both `openai.com` and `anthropic.com` returned `HTTP 404` on root `/llms.txt` (and remember: Google Search Central explicitly states that [Google Search and AI Overviews ignore `llms.txt`](https://clawdecade.com/guides/does-llms-txt-help-google-ai-overviews/)).
+- [`data/ai-crawler-benchmark-summary.csv`](./data/ai-crawler-benchmark-summary.csv) & [`data/ai-crawler-benchmark-summary.json`](./data/ai-crawler-benchmark-summary.json) — **500-domain v2 summary dataset** (`datasetFingerprint: "clawdecade-verified-2026Q4-v1"`):
+  - `domain`: Canonical evaluated domain.
+  - `sector`: Industry cohort (`AI & LLM Platforms`, `Developer Docs & Cloud Infra`, `B2B SaaS & Marketing`, `News, Media & Publishing`, `E-commerce & Marketplaces`; `_canary_verification` marks the synthetic integrity row `example.invalid` and should be excluded from aggregate denominators).
+  - `allows_ai_search`: Boolean summary indicating whether core AI search citation crawlers are permitted.
+  - `blocks_ai_training`: Boolean summary indicating whether core foundation-model training crawlers are disallowed.
+  - `has_llms_txt`: Boolean indicating whether root `/llms.txt` returns a valid non-HTML document.
+  - `report_url`: Permanent link to the full 22-crawler rule table, historical policy timeline, and copy-paste `robots.txt` remediation patch on Clawdecade (`https://clawdecade.com/check/<domain>/`).
+- [`data/ai-crawler-benchmark-2026-12.csv`](./data/ai-crawler-benchmark-2026-12.csv) / [`.json`](./data/ai-crawler-benchmark-2026-12.json) — Initial 50-domain v1 pilot snapshot (Dec 7, 2026).
 
----
+## License & Attribution
 
-## Finding 2: 80% of Cloudflare `Content-Signal` adopters leave `ai-train=yes` enabled
-
-**10 of the 50 domains (20% overall — half of the 20 Cloudflare-proxied domains)** emitted a `Content-Signal` directive inside `/robots.txt`.
-
-However, **8 out of 10** (`nuxt.com`, `laravel.com`, `supabase.com`, `fly.io`, `render.com`, `netlify.com`, `sentry.io`, and `intercom.com`) served:
-
-```text
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
-```
-
-Only **2 domains** (`replicate.com` and `cal.com`) customized the signal to permit RAG/search input while refusing model training (`ai-train=no, ai-input=yes`). If you turn on Cloudflare managed `robots.txt` injection without adjusting the policy, your file explicitly broadcasts `ai-train=yes`. (See our [Cloudflare Content Signals & WAF playbook](https://clawdecade.com/guides/cloudflare-content-signals/).)
-
----
-
-## Finding 3: Separating AI Search Citations (`OAI-SearchBot`) from Model Training (`GPTBot`) is still rare
-
-OpenAI, Anthropic, Apple, Google, Meta, and Amazon all publish separate mechanisms for search visibility versus model training:
-- [OAI-SearchBot vs GPTBot](https://clawdecade.com/crawlers/oai-searchbot-vs-gptbot/)
-- [Claude-SearchBot vs ClaudeBot](https://clawdecade.com/crawlers/claude-searchbot-vs-claudebot/)
-- [Googlebot vs Google-Extended](https://clawdecade.com/crawlers/googlebot-vs-google-extended/)
-- [Applebot vs Applebot-Extended](https://clawdecade.com/crawlers/applebot-vs-applebot-extended/)
-
-In our sample:
-- **`figma.com`** cleanly separates **both** OpenAI and Anthropic (`OAI-SearchBot: Allow`, `GPTBot: Disallow`; `Claude-SearchBot: Allow`, `ClaudeBot: Disallow`).
-- **`bbc.com`** and **`nytimes.com`** block **both** search citation and training crawlers across OpenAI, Anthropic, and Perplexity while leaving `Googlebot` and `Applebot` open.
-- **`reuters.com`** allows `OAI-SearchBot` while blocking `GPTBot` in `robots.txt`, yet returns `HTTP 401` at the edge on unauthenticated page fetches.
-- **`stackoverflow.com`** returned `HTTP 418` at the Cloudflare edge even on `/robots.txt`.
-
----
-
-## Finding 4: 0 of 50 domains have deployed the Oct 2026 IETF `__usage_ai-training` token yet
-
-On October 30, 2026, `draft-kelley-aipref-training-preference-signal-00` introduced `User-agent: __usage_ai-training`, with Google, Microsoft, and OpenAI announcing plans to honor it in 2027.
-
-Five weeks later, **0 out of 50 domains** include `__usage_ai-training` in production `robots.txt`. Furthermore, Section 4.2 of the draft mandates that wildcard groups (`User-agent: *`) **never match** `__usage_ai-training`, and neither Google nor Microsoft enforces it until early 2027 (Microsoft's crawl enforcement starts February 1, 2027). Keep explicit per-vendor training blocks in place alongside `__usage_ai-training` during the transition — full details in [`__usage_ai-training` in `robots.txt`: rules & vendor timelines](https://clawdecade.com/guides/usage-ai-training-robots-txt/).
-
----
-
-## Test Your Own Domain or Export Framework Configs
-
-- **Run a free 6-check HTTP audit**: `npx clawdecade https://yourdomain.com` or test in browser at [clawdecade.com](https://clawdecade.com/)
-- **Generate RFC 9309 search-allow / training-block rules** (plain `robots.txt`, Next.js `app/robots.ts`, Shopify `robots.txt.liquid`, WordPress `mu-plugin`, Nginx): [Free AI `robots.txt` Generator](https://clawdecade.com/tools/ai-robots-txt-generator/)
-- **Stack-specific implementation guides (16 frameworks & CDNs)**: [Technical Crawler Control Guides](https://clawdecade.com/guides/)
-
-## License
-
-Creative Commons Attribution 4.0 International (CC BY 4.0). Attribution link: https://clawdecade.com/benchmarks/ai-crawler-llms-txt-adoption/
+Licensed under **CC BY 4.0** — attribution with a link to `https://clawdecade.com/benchmarks/ai-crawler-llms-txt-adoption/` is required.
