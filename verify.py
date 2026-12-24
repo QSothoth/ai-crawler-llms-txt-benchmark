@@ -1,4 +1,5 @@
 """Check the public summary, including unknown flags and the excluded test row."""
+from evidence import build, SLUGS
 import csv
 import json
 from collections import Counter
@@ -24,3 +25,18 @@ page = (base / 'docs/index.html').read_text()
 embedded = page.split('id="sample">')[1].split('</script>')[0]
 assert json.loads(embedded) == [r for r in source['domains'] if r['sector'] != '_canary_verification']
 print("Explorer matches all 500 source records")
+
+for name, text in build().items():
+    assert (base/'docs'/name).read_bytes() == text.encode(), f'Rebuild {name} with python3 evidence.py'
+with (base/'docs/search-access.csv').open(newline='') as f:
+    tab = list(csv.DictReader(f))
+assert len(tab) == 18
+for group in tab:
+    state = {'Not detected':'false', 'Detected':'true', 'Unknown':''}[group['llms_txt']]
+    subset = [r for r in rows if r['has_llms_txt'] == state and group['sector'] in (r['sector'],'All sectors')]
+    assert len(subset) == int(group['domains'])
+    for label,value in [('allowed','true'),('blocked','false'),('unknown','')]:
+        assert int(group['oai_searchbot_'+label]) == sum(r['allows_ai_search'] == value for r in subset)
+assert {s:sum(r['sector']==s and r['blocks_ai_training']=='true' for r in rows) for s in SLUGS} == dict(zip(SLUGS,[3,3,1,8,48]))
+assert all(not str(v).lstrip().startswith(('=', '+','-','@')) for r in rows for v in r.values())
+print("Verified all 18 cross-tab rows, five industry counts and the static research note")

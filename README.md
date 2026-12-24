@@ -44,11 +44,17 @@ The summary compares OAI-SearchBot (search) with GPTBot (training). It cannot es
 
 1. **Only `6.4%` (`32 / 500`) allow OAI-SearchBot while blocking GPTBot** — almost as many (`31 / 500`, including `26` news publishers) block both bots.
 2. **`/llms.txt` adoption is `39.8%` overall (`199 / 500`), polarized `16.8x` by sector:** `67%` of B2B SaaS & Marketing and `58%` of AI & LLM Platforms serve `/llms.txt`, versus `4%` of News, Media & Publishing.
-3. **News & Media accounts for `76.2%` (`48 / 63`) of all training-crawler blocks** in the 500-domain benchmark, while 3 B2B SaaS sites, 3 AI platforms and 1 developer site explicitly block training.
+3. **News & Media accounts for `76.2%` (`48 / 63`) of all training-crawler blocks** in the 500-domain benchmark, with 8 in e-commerce, 3 in B2B SaaS, 3 in AI platforms and 1 in developer infrastructure.
+
+## Does OAI-SearchBot access require an llms.txt file?
+
+Among 231 sites with no detected root file, **185 allowed search**, 30 blocked it and 16 had unknown rules. The study measured policy only. A detected file does not prove an actual visit or citation.
+
+[Inspect the 185 domains](https://qsothoth.github.io/ai-crawler-llms-txt-benchmark/#policy=allowed-missing) · [Read the industry breakdown](https://qsothoth.github.io/ai-crawler-llms-txt-benchmark/search-access.html) · [Download counts](./docs/search-access.csv)
 
 ## Reproduce the counts
 
-Run `python3 verify.py` from the repository root. This checks the CSV against the JSON and verifies all 500 explorer records. Exclude the synthetic integrity row before calculating percentages. Of the remaining domains, 58 lack a search and training classification and 70 have unknown llms.txt status. Treat missing values as unknown. The percentages above use all 500 domains or all 100 in each sector.
+Run `python3 evidence.py` to rebuild the research note and summary CSV. Run `python3 verify.py` from the repository root. This checks the CSV against the JSON and verifies all 500 explorer records. Exclude the synthetic integrity row before calculating percentages. Of the remaining domains, 58 lack a search and training classification and 70 have unknown llms.txt status. Treat missing values as unknown. The percentages above use all 500 domains or all 100 in each sector.
 
 ## Files & Schema
 

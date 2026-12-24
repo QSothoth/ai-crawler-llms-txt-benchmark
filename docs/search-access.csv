@@ -1,0 +1,19 @@
+snapshot,sector,llms_txt,oai_searchbot_allowed,oai_searchbot_blocked,oai_searchbot_unknown,domains
+2026-12-12,AI & LLM Platforms,Not detected,29,4,3,36
+2026-12-12,AI & LLM Platforms,Detected,57,0,1,58
+2026-12-12,AI & LLM Platforms,Unknown,1,1,4,6
+2026-12-12,B2B SaaS & Marketing,Not detected,24,0,0,24
+2026-12-12,B2B SaaS & Marketing,Detected,67,0,0,67
+2026-12-12,B2B SaaS & Marketing,Unknown,5,0,4,9
+2026-12-12,Developer Docs & Cloud Infra,Not detected,41,1,5,47
+2026-12-12,Developer Docs & Cloud Infra,Detected,49,0,0,49
+2026-12-12,Developer Docs & Cloud Infra,Unknown,0,0,4,4
+2026-12-12,E-commerce & Marketplaces,Not detected,41,1,6,48
+2026-12-12,E-commerce & Marketplaces,Detected,21,0,0,21
+2026-12-12,E-commerce & Marketplaces,Unknown,9,0,22,31
+2026-12-12,"News, Media & Publishing",Not detected,50,24,2,76
+2026-12-12,"News, Media & Publishing",Detected,4,0,0,4
+2026-12-12,"News, Media & Publishing",Unknown,11,2,7,20
+2026-12-12,All sectors,Not detected,185,30,16,231
+2026-12-12,All sectors,Detected,198,0,1,199
+2026-12-12,All sectors,Unknown,26,3,41,70
