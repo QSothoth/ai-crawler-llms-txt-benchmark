@@ -26,7 +26,17 @@ function render() {
     const link = document.createElement("a");
     link.href = r.report_url + "?utm_source=github&utm_medium=referral&utm_campaign=dataset-report";
     link.textContent = r.domain;
-    row.appendChild(document.createElement("td")).appendChild(link);
+    const domainCell = row.appendChild(document.createElement("td"));
+    domainCell.appendChild(link);
+    const peer = document.createElement("a");
+    const target = new URL("https://clawdecade.com/tools/robots-txt-ai-diff/");
+    target.search = new URLSearchParams({b:r.domain,utm_source:"github",utm_medium:"referral",utm_campaign:"dataset-peer"});
+    target.hash = "diff-workbench-heading";
+    peer.href = target.href;
+    peer.className = "peer";
+    peer.textContent = "Use as peer";
+    peer.setAttribute("aria-label","Use as peer: " + r.domain);
+    domainCell.appendChild(peer);
     for (const value of [r.sector, r.allows_ai_search, r.blocks_ai_training, r.has_llms_txt]) {
       row.appendChild(document.createElement("td")).textContent =
         typeof value === "string" ? value : value == null ? "Unknown" : value ? "Yes" : "No";
