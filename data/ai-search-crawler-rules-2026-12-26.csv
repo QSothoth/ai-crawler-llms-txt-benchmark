@@ -1,0 +1,501 @@
+domain,sector,snapshot_date,robots_observed,evidence,OAI-SearchBot,OAI-SearchBot_group,Claude-SearchBot,Claude-SearchBot_group,PerplexityBot,PerplexityBot_group,report_url
+1password.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,*,https://clawdecade.com/check/1password.com/
+9to5mac.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/9to5mac.com/
+abc.net.au,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,block,PerplexityBot,https://clawdecade.com/check/abc.net.au/
+abcnews.go.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/abcnews.go.com/
+activecampaign.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/activecampaign.com/
+adidas.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/adidas.com/
+adobe.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/adobe.com/
+adorama.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/adorama.com/
+agoda.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/agoda.com/
+ahrefs.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/ahrefs.com/
+ai.google.dev,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/ai.google.dev/
+ai21.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/ai21.com/
+aider.chat,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,(implicit),allow,(implicit),allow,(implicit),https://clawdecade.com/check/aider.chat/
+airbnb.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-Searchbot,allow,*,allow,PerplexityBot,https://clawdecade.com/check/airbnb.com/
+airtable.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/airtable.com/
+akamai.com,Developer Docs & Cloud Infra,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/akamai.com/
+aleph-alpha.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/aleph-alpha.com/
+algolia.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/algolia.com/
+alibaba.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/alibaba.com/
+aliexpress.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/aliexpress.com/
+aljazeera.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,block,PerplexityBot,https://clawdecade.com/check/aljazeera.com/
+amazon.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/amazon.com/
+amplitude.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/amplitude.com/
+angular.dev,Developer Docs & Cloud Infra,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/angular.dev/
+ansible.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/ansible.com/
+anthropic.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/anthropic.com/
+apache.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/apache.org/
+apnews.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/apnews.com/
+apple.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,*,https://clawdecade.com/check/apple.com/
+archlinux.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/archlinux.org/
+arstechnica.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/arstechnica.com/
+arxiv.org,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/arxiv.org/
+asana.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/asana.com/
+asos.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/asos.com/
+assemblyai.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/assemblyai.com/
+atlassian.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/atlassian.com/
+auth0.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/auth0.com/
+aws.amazon.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/aws.amazon.com/
+axios.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/axios.com/
+azure.microsoft.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/azure.microsoft.com/
+bamboohr.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,PerplexityBot,https://clawdecade.com/check/bamboohr.com/
+barrons.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,block,*,block,*,https://clawdecade.com/check/barrons.com/
+basecamp.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/basecamp.com/
+bbc.co.uk,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/bbc.co.uk/
+bbc.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/bbc.com/
+beautiful.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/beautiful.ai/
+bestbuy.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/bestbuy.com/
+bhphotovideo.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/bhphotovideo.com/
+bigcommerce.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/bigcommerce.com/
+bitbucket.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/bitbucket.org/
+bitwarden.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/bitwarden.com/
+blackforestlabs.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/blackforestlabs.ai/
+bloomberg.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/bloomberg.com/
+bolt.new,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/bolt.new/
+booking.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/booking.com/
+box.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/box.com/
+brandwatch.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/brandwatch.com/
+brevo.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/brevo.com/
+britannica.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/britannica.com/
+buffer.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/buffer.com/
+bun.sh,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/bun.sh/
+businessinsider.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/businessinsider.com/
+cal.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/cal.com/
+calendly.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/calendly.com/
+campaignmonitor.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/campaignmonitor.com/
+canva.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,PerplexityBot,https://clawdecade.com/check/canva.com/
+cbc.ca,"News, Media & Publishing",2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/cbc.ca/
+cbsnews.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/cbsnews.com/
+cerebras.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/cerebras.ai/
+character.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/character.ai/
+chatgpt.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,block,PerplexityBot,https://clawdecade.com/check/chatgpt.com/
+chewy.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/chewy.com/
+circleci.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/circleci.com/
+claude.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,allow,*,allow,*,https://clawdecade.com/check/claude.ai/
+clickhouse.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/clickhouse.com/
+clickup.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/clickup.com/
+cloud.google.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/cloud.google.com/
+cloudflare.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,PerplexityBot,https://clawdecade.com/check/cloudflare.com/
+cloudinary.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/cloudinary.com/
+cnbc.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/cnbc.com/
+cnet.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/cnet.com/
+cnn.com,"News, Media & Publishing",2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/cnn.com/
+cockroachlabs.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,PerplexityBot,https://clawdecade.com/check/cockroachlabs.com/
+cohere.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/cohere.com/
+confluent.io,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/confluent.io/
+constantcontact.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/constantcontact.com/
+contentful.com,B2B SaaS & Marketing,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/contentful.com/
+continue.dev,AI & LLM Platforms,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/continue.dev/
+convertkit.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/convertkit.com/
+copy.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/copy.ai/
+corriere.it,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/corriere.it/
+costco.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/costco.com/
+coursera.org,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,PerplexityBot,https://clawdecade.com/check/coursera.org/
+crateandbarrel.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/crateandbarrel.com/
+crates.io,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/crates.io/
+crewai.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/crewai.com/
+ctvnews.ca,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,allow,*,block,PerplexityBot,https://clawdecade.com/check/ctvnews.ca/
+cursor.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/cursor.com/
+cvs.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/cvs.com/
+databricks.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/databricks.com/
+datadoghq.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/datadoghq.com/
+debian.org,Developer Docs & Cloud Infra,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/debian.org/
+decathlon.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/decathlon.com/
+deepgram.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/deepgram.com/
+deepl.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/deepl.com/
+deepmind.google,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/deepmind.google/
+deepseek.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/deepseek.com/
+dell.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/dell.com/
+deno.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/deno.com/
+depop.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/depop.com/
+descript.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,PerplexityBot,https://clawdecade.com/check/descript.com/
+developer.android.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/developer.android.com/
+developer.apple.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/developer.apple.com/
+developer.mozilla.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/developer.mozilla.org/
+developers.cloudflare.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/developers.cloudflare.com/
+developers.google.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/developers.google.com/
+devin.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/devin.ai/
+dify.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/dify.ai/
+digitalocean.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/digitalocean.com/
+djangoproject.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/djangoproject.com/
+docker.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/docker.com/
+docs.astro.build,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/docs.astro.build/
+docs.aws.amazon.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/docs.aws.amazon.com/
+docs.docker.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/docs.docker.com/
+docs.github.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/docs.github.com/
+docusign.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,*,https://clawdecade.com/check/docusign.com/
+doordash.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/doordash.com/
+dropbox.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/dropbox.com/
+dw.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,allow,*,block,PerplexityBot,https://clawdecade.com/check/dw.com/
+ebay.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/ebay.com/
+economist.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/economist.com/
+elastic.co,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/elastic.co/
+elevenlabs.io,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/elevenlabs.io/
+elmundo.es,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/elmundo.es/
+elpais.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/elpais.com/
+engadget.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/engadget.com/
+etsy.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/etsy.com/
+euronews.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,PerplexityBot,https://clawdecade.com/check/euronews.com/
+eventbrite.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/eventbrite.com/
+expedia.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/expedia.com/
+expressjs.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/expressjs.com/
+fal.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/fal.ai/
+fastcompany.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/fastcompany.com/
+fastly.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/fastly.com/
+figma.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/figma.com/
+fireflies.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/fireflies.ai/
+fireworks.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/fireworks.ai/
+fiverr.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/fiverr.com/
+flipkart.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/flipkart.com/
+flowiseai.com,AI & LLM Platforms,2026-12-26,2026-12-12,earlier,allow,*,allow,*,allow,*,https://clawdecade.com/check/flowiseai.com/
+fly.io,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/fly.io/
+forbes.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/forbes.com/
+fortune.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/fortune.com/
+framer.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/framer.com/
+france24.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/france24.com/
+freebsd.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/freebsd.org/
+freelancer.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/freelancer.com/
+freshworks.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/freshworks.com/
+ft.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,block,PerplexityBot,https://clawdecade.com/check/ft.com/
+fullstory.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/fullstory.com/
+gamma.app,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,(implicit),allow,(implicit),https://clawdecade.com/check/gamma.app/
+gap.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,PerplexityBot,https://clawdecade.com/check/gap.com/
+gemini.google.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/gemini.google.com/
+getresponse.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/getresponse.com/
+ghost.org,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/ghost.org/
+github.blog,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/github.blog/
+github.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/github.com/
+gitlab.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,PerplexityBot,https://clawdecade.com/check/gitlab.com/
+gizmodo.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/gizmodo.com/
+go.dev,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/go.dev/
+goat.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/goat.com/
+gradle.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/gradle.org/
+grafana.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/grafana.com/
+grammarly.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/grammarly.com/
+graphql.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/graphql.org/
+grok.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,PerplexityBot,https://clawdecade.com/check/grok.com/
+groq.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/groq.com/
+grubhub.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/grubhub.com/
+gumroad.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/gumroad.com/
+gusto.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/gusto.com/
+gymshark.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/gymshark.com/
+hashicorp.com,Developer Docs & Cloud Infra,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/hashicorp.com/
+hbr.org,"News, Media & Publishing",2026-12-26,2026-12-12,earlier,allow,*,allow,*,allow,*,https://clawdecade.com/check/hbr.org/
+heap.io,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/heap.io/
+heroku.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/heroku.com/
+hetzner.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/hetzner.com/
+heygen.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/heygen.com/
+hm.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/hm.com/
+homedepot.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/homedepot.com/
+hootsuite.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,PerplexityBot,https://clawdecade.com/check/hootsuite.com/
+hotels.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/hotels.com/
+hotjar.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,PerplexityBot,https://clawdecade.com/check/hotjar.com/
+hp.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/hp.com/
+hubspot.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/hubspot.com/
+hubstaff.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/hubstaff.com/
+huggingface.co,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/huggingface.co/
+ibm.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/ibm.com/
+ideogram.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/ideogram.ai/
+ietf.org,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/ietf.org/
+iherb.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/iherb.com/
+ikea.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/ikea.com/
+inc.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/inc.com/
+independent.co.uk,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/independent.co.uk/
+indianexpress.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/indianexpress.com/
+inflection.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/inflection.ai/
+instacart.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,block,*,block,PerplexityBot,https://clawdecade.com/check/instacart.com/
+intercom.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/intercom.com/
+intuit.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/intuit.com/
+investopedia.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/investopedia.com/
+japantimes.co.jp,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/japantimes.co.jp/
+jasper.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,PerplexityBot,https://clawdecade.com/check/jasper.ai/
+jd.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/jd.com/
+jenkins.io,Developer Docs & Cloud Infra,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/jenkins.io/
+kaggle.com,AI & LLM Platforms,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/kaggle.com/
+kayak.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/kayak.com/
+keras.io,AI & LLM Platforms,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/keras.io/
+klaviyo.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/klaviyo.com/
+kohls.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/kohls.com/
+kotlinlang.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/kotlinlang.org/
+krea.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/krea.ai/
+kroger.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/kroger.com/
+kubernetes.io,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/kubernetes.io/
+labelbox.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/labelbox.com/
+langchain.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,(implicit),allow,(implicit),allow,(implicit),https://clawdecade.com/check/langchain.com/
+langfuse.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/langfuse.com/
+laravel.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/laravel.com/
+lastpass.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/lastpass.com/
+later.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/later.com/
+lazada.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/lazada.com/
+learn.microsoft.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/learn.microsoft.com/
+lefigaro.fr,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,block,Claude-SearchBot,allow,*,https://clawdecade.com/check/lefigaro.fr/
+lemonde.fr,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,block,Claude-SearchBot,allow,*,https://clawdecade.com/check/lemonde.fr/
+lenovo.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/lenovo.com/
+leonardo.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/leonardo.ai/
+levis.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/levis.com/
+linear.app,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/linear.app/
+linode.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/linode.com/
+linuxfoundation.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/linuxfoundation.org/
+livescience.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/livescience.com/
+llamaindex.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/llamaindex.ai/
+lmstudio.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/lmstudio.ai/
+loom.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/loom.com/
+lovable.dev,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/lovable.dev/
+lowes.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/lowes.com/
+lululemon.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/lululemon.com/
+lumalabs.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/lumalabs.ai/
+macys.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/macys.com/
+mailchimp.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/mailchimp.com/
+mailerlite.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/mailerlite.com/
+mailgun.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/mailgun.com/
+marketwatch.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,block,*,block,*,https://clawdecade.com/check/marketwatch.com/
+mashable.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/mashable.com/
+maven.apache.org,Developer Docs & Cloud Infra,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/maven.apache.org/
+medium.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/medium.com/
+mercadolibre.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,block,PerplexityBot,https://clawdecade.com/check/mercadolibre.com/
+mercari.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/mercari.com/
+meta.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,block,*,block,*,block,PerplexityBot,https://clawdecade.com/check/meta.ai/
+microcenter.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/microcenter.com/
+midjourney.com,AI & LLM Platforms,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/midjourney.com/
+milvus.io,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/milvus.io/
+miro.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/miro.com/
+mistral.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/mistral.ai/
+mixpanel.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/mixpanel.com/
+mlflow.org,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,PerplexityBot,https://clawdecade.com/check/mlflow.org/
+modal.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/modal.com/
+monday.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,PerplexityBot,https://clawdecade.com/check/monday.com/
+mongodb.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/mongodb.com/
+morningstar.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/morningstar.com/
+moz.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/moz.com/
+mozilla.org,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/mozilla.org/
+mural.co,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/mural.co/
+mysql.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/mysql.com/
+nationalgeographic.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/nationalgeographic.com/
+nature.com,"News, Media & Publishing",2026-12-26,2026-12-12,earlier,allow,*,allow,*,block,PerplexityBot,https://clawdecade.com/check/nature.com/
+nbcnews.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/nbcnews.com/
+ndtv.com,"News, Media & Publishing",2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/ndtv.com/
+neon.tech,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/neon.tech/
+netlify.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,PerplexityBot,https://clawdecade.com/check/netlify.com/
+newegg.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/newegg.com/
+newrelic.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/newrelic.com/
+newscientist.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/newscientist.com/
+newsweek.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,block,PerplexityBot,https://clawdecade.com/check/newsweek.com/
+newyorker.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/newyorker.com/
+nextjs.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-11,earlier,allow,(implicit),allow,(implicit),allow,(implicit),https://clawdecade.com/check/nextjs.org/
+nginx.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/nginx.org/
+nike.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/nike.com/
+nikkei.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/nikkei.com/
+nodejs.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/nodejs.org/
+nordstrom.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/nordstrom.com/
+notion.so,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/notion.so/
+npmjs.com,Developer Docs & Cloud Infra,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/npmjs.com/
+npr.org,"News, Media & Publishing",2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/npr.org/
+nuxt.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/nuxt.com/
+nvidia.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/nvidia.com/
+nytimes.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/nytimes.com/
+okta.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,(implicit),allow,(implicit),allow,(implicit),https://clawdecade.com/check/okta.com/
+ollama.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/ollama.com/
+openai.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/openai.com/
+openrouter.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/openrouter.ai/
+openssl.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,block,*,block,*,block,*,https://clawdecade.com/check/openssl.org/
+opensuse.org,Developer Docs & Cloud Infra,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/opensuse.org/
+optimizely.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/optimizely.com/
+oracle.com,Developer Docs & Cloud Infra,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/oracle.com/
+otter.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/otter.ai/
+overstock.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/overstock.com/
+ovhcloud.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-12,earlier,allow,*,allow,*,allow,*,https://clawdecade.com/check/ovhcloud.com/
+packagist.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/packagist.org/
+pagerduty.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/pagerduty.com/
+patagonia.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/patagonia.com/
+pcmag.com,"News, Media & Publishing",2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/pcmag.com/
+perplexity.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/perplexity.ai/
+phind.com,AI & LLM Platforms,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/phind.com/
+photoroom.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/photoroom.com/
+php.net,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/php.net/
+pi.ai,AI & LLM Platforms,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/pi.ai/
+pika.art,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/pika.art/
+pinecone.io,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/pinecone.io/
+pipedrive.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/pipedrive.com/
+planetscale.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/planetscale.com/
+poe.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,block,*,block,*,block,*,https://clawdecade.com/check/poe.com/
+politico.com,"News, Media & Publishing",2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/politico.com/
+politico.eu,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/politico.eu/
+poshmark.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/poshmark.com/
+postgresql.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/postgresql.org/
+posthog.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,(implicit),allow,(implicit),allow,(implicit),https://clawdecade.com/check/posthog.com/
+potterybarn.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/potterybarn.com/
+priceline.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,*,https://clawdecade.com/check/priceline.com/
+prisma.io,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/prisma.io/
+puma.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/puma.com/
+pypi.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/pypi.org/
+python.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/python.org/
+pytorch.org,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/pytorch.org/
+qdrant.tech,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/qdrant.tech/
+quantamagazine.org,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/quantamagazine.org/
+quillbot.com,AI & LLM Platforms,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/quillbot.com/
+qwen.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/qwen.ai/
+railway.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/railway.com/
+rakuten.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/rakuten.com/
+react.dev,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/react.dev/
+redbubble.com,E-commerce & Marketplaces,2026-12-26,2026-12-12,earlier,allow,*,allow,*,allow,*,https://clawdecade.com/check/redbubble.com/
+redhat.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/redhat.com/
+redis.io,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,PerplexityBot,https://clawdecade.com/check/redis.io/
+rei.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/rei.com/
+remove.bg,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,PerplexityBot,https://clawdecade.com/check/remove.bg/
+render.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/render.com/
+replicate.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/replicate.com/
+replit.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/replit.com/
+repubblica.it,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,block,PerplexityBot,https://clawdecade.com/check/repubblica.it/
+reuters.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,block,*,block,*,https://clawdecade.com/check/reuters.com/
+rippling.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/rippling.com/
+roboflow.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/roboflow.com/
+ruby-lang.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/ruby-lang.org/
+rubygems.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/rubygems.org/
+runwayml.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/runwayml.com/
+rust-lang.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-11,earlier,allow,(implicit),allow,(implicit),allow,(implicit),https://clawdecade.com/check/rust-lang.org/
+salesforce.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/salesforce.com/
+sambanova.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/sambanova.ai/
+samsung.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,PerplexityBot,https://clawdecade.com/check/samsung.com/
+sanity.io,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/sanity.io/
+sap.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/sap.com/
+scale.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/scale.com/
+science.org,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/science.org/
+sciencedaily.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/sciencedaily.com/
+scientificamerican.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/scientificamerican.com/
+scikit-learn.org,AI & LLM Platforms,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/scikit-learn.org/
+scmp.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/scmp.com/
+screamingfrog.co.uk,B2B SaaS & Marketing,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/screamingfrog.co.uk/
+segment.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/segment.com/
+semrush.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/semrush.com/
+sendgrid.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/sendgrid.com/
+sentry.io,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/sentry.io/
+sephora.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/sephora.com/
+seranking.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,OAI-Searchbot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/seranking.com/
+servicenow.com,B2B SaaS & Marketing,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/servicenow.com/
+shopee.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/shopee.com/
+shopify.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/shopify.com/
+shopify.dev,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/shopify.dev/
+similarweb.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/similarweb.com/
+skillshare.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/skillshare.com/
+sky.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,*,https://clawdecade.com/check/sky.com/
+skyscanner.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/skyscanner.com/
+slack.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/slack.com/
+slate.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/slate.com/
+smartsheet.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/smartsheet.com/
+smh.com.au,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,allow,*,block,perplexitybot,https://clawdecade.com/check/smh.com.au/
+smithsonianmag.com,"News, Media & Publishing",2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/smithsonianmag.com/
+snowflake.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/snowflake.com/
+sourcegraph.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/sourcegraph.com/
+speechmatics.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/speechmatics.com/
+spiegel.de,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,allow,*,https://clawdecade.com/check/spiegel.de/
+splunk.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/splunk.com/
+spring.io,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/spring.io/
+sproutsocial.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/sproutsocial.com/
+sqlite.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/sqlite.org/
+squarespace.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/squarespace.com/
+stability.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/stability.ai/
+stackoverflow.com,"News, Media & Publishing",2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/stackoverflow.com/
+stockx.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/stockx.com/
+straitstimes.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/straitstimes.com/
+stripe.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/stripe.com/
+stubhub.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/stubhub.com/
+substack.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/substack.com/
+suno.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/suno.com/
+supabase.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/supabase.com/
+surferseo.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/surferseo.com/
+surveymonkey.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/surveymonkey.com/
+svelte.dev,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/svelte.dev/
+swift.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/swift.org/
+synthesia.io,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/synthesia.io/
+tabnine.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/tabnine.com/
+tailscale.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/tailscale.com/
+tailwindcss.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-11,earlier,allow,(implicit),allow,(implicit),allow,(implicit),https://clawdecade.com/check/tailwindcss.com/
+taobao.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/taobao.com/
+target.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/target.com/
+teamwork.com,B2B SaaS & Marketing,2026-12-26,2026-12-12,earlier,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/teamwork.com/
+techcrunch.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/techcrunch.com/
+technologyreview.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/technologyreview.com/
+telegraph.co.uk,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/telegraph.co.uk/
+temu.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/temu.com/
+tensorflow.org,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/tensorflow.org/
+terraform.io,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/terraform.io/
+theatlantic.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/theatlantic.com/
+theglobeandmail.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/theglobeandmail.com/
+theguardian.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/theguardian.com/
+thehill.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,allow,*,block,PerplexityBot,https://clawdecade.com/check/thehill.com/
+thehindu.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,allow,*,block,PerplexityBot,https://clawdecade.com/check/thehindu.com/
+thenextweb.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/thenextweb.com/
+thenorthface.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/thenorthface.com/
+thetimes.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,block,*,block,*,https://clawdecade.com/check/thetimes.com/
+theverge.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/theverge.com/
+ticketmaster.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/ticketmaster.com/
+time.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/time.com/
+todoist.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/todoist.com/
+together.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/together.ai/
+tomshardware.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/tomshardware.com/
+travelocity.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/travelocity.com/
+trello.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/trello.com/
+trip.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/trip.com/
+tripadvisor.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,*,allow,PerplexityBot,https://clawdecade.com/check/tripadvisor.com/
+trychroma.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/trychroma.com/
+turso.tech,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/turso.tech/
+twilio.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/twilio.com/
+typeform.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/typeform.com/
+typescriptlang.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-11,earlier,allow,(implicit),allow,(implicit),allow,(implicit),https://clawdecade.com/check/typescriptlang.org/
+ubereats.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/ubereats.com/
+ubuntu.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/ubuntu.com/
+udemy.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/udemy.com/
+udio.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/udio.com/
+ulta.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/ulta.com/
+unbounce.com,B2B SaaS & Marketing,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/unbounce.com/
+underarmour.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/underarmour.com/
+uniqlo.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/uniqlo.com/
+upstash.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/upstash.com/
+upwork.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/upwork.com/
+usatoday.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/usatoday.com/
+v0.dev,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/v0.dev/
+venturebeat.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,PerplexityBot,https://clawdecade.com/check/venturebeat.com/
+vercel.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/vercel.com/
+viagogo.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/viagogo.com/
+vinted.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/vinted.com/
+vite.dev,Developer Docs & Cloud Infra,2026-12-26,2026-12-11,earlier,allow,(implicit),allow,(implicit),allow,(implicit),https://clawdecade.com/check/vite.dev/
+vllm.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/vllm.ai/
+vox.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/vox.com/
+vrbo.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/vrbo.com/
+vuejs.org,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/vuejs.org/
+vultr.com,Developer Docs & Cloud Infra,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/vultr.com/
+vwo.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/vwo.com/
+w3.org,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/w3.org/
+walgreens.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/walgreens.com/
+walmart.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/walmart.com/
+wandb.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/wandb.ai/
+washingtonpost.com,"News, Media & Publishing",2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/washingtonpost.com/
+wayfair.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/wayfair.com/
+weaviate.io,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,PerplexityBot,https://clawdecade.com/check/weaviate.io/
+webflow.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/webflow.com/
+westelm.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/westelm.com/
+wholefoodsmarket.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/wholefoodsmarket.com/
+wikipedia.org,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/wikipedia.org/
+williams-sonoma.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/williams-sonoma.com/
+windsurf.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/windsurf.com/
+wired.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,*,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/wired.com/
+wix.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/wix.com/
+wixstudio.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/wixstudio.com/
+woocommerce.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/woocommerce.com/
+wordpress.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/wordpress.com/
+workday.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/workday.com/
+wrike.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/wrike.com/
+writesonic.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/writesonic.com/
+wsj.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,block,*,block,*,https://clawdecade.com/check/wsj.com/
+x.ai,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/x.ai/
+xero.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/xero.com/
+you.com,AI & LLM Platforms,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/you.com/
+zapier.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,OAI-SearchBot,allow,Claude-SearchBot,allow,PerplexityBot,https://clawdecade.com/check/zapier.com/
+zappos.com,E-commerce & Marketplaces,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/zappos.com/
+zara.com,E-commerce & Marketplaces,2026-12-26,,unknown,unknown,,unknown,,unknown,,https://clawdecade.com/check/zara.com/
+zdnet.com,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,OAI-SearchBot,block,Claude-SearchBot,block,PerplexityBot,https://clawdecade.com/check/zdnet.com/
+zeit.de,"News, Media & Publishing",2026-12-26,2026-12-26,same_day,block,*,block,*,block,*,https://clawdecade.com/check/zeit.de/
+zendesk.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/zendesk.com/
+zoho.com,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/zoho.com/
+zoom.us,B2B SaaS & Marketing,2026-12-26,2026-12-26,same_day,allow,*,allow,*,allow,*,https://clawdecade.com/check/zoom.us/

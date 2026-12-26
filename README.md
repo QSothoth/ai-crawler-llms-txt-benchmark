@@ -29,6 +29,25 @@ Empirical HTTP audit of **500 high-visibility public domains** across 5 balanced
 
 The summary compares OAI-SearchBot (search) with GPTBot (training). It cannot establish policy for other crawlers.
 
+## Where did search crawler rules differ on Dec 26, 2026?
+
+The [Dec 26 CSV](./data/ai-search-crawler-rules-2026-12-26.csv) compares robots.txt rules for OAI-SearchBot, Claude-SearchBot, and PerplexityBot at `/`. The Dec 12 summary and explorer compare search with training on the same 500 domains.
+
+**38 of 432 sites** with same-day observations allowed one search crawler and blocked another. Among sites that allowed OAI-SearchBot, 31 of 400 blocked at least one other crawler. Among sites that blocked OAI-SearchBot, 7 of 32 allowed at least one other crawler. Both counts exclude 11 earlier observations and 57 unknowns. Root rules cannot establish access to other paths, visits, or citations.
+
+The split appeared at **33 of 89 news and publishing sites** and **5 of 343 other sites** in this panel. We noticed the sector pattern after examining the sample. The five sectors each have 100 selected domains, so these rates do not describe the web.
+
+Could the missing observations reverse the comparison? Hold every observed rule fixed. Count none of the 11 unresolved news sites as mixed, and count all 57 unresolved sites in other sectors as mixed. Even that gives 33/100 versus 62/400, a gap of 17.5 percentage points. This check only addresses missing observations in this panel. It cannot correct sampling bias or errors in observed rules.
+
+Run [search_rules.py](./search_rules.py) offline with Python 3. The first command verifies the snapshot, prints sector counts and computes this bound. The second lists the six news sites that blocked OAI-SearchBot and allowed Claude-SearchBot or PerplexityBot.
+
+```sh
+python3 search_rules.py
+python3 search_rules.py --news
+```
+
+Cite Clawdecade, *AI search crawler rules*, 2026-12-26, [CC BY 4.0](./LICENSE). Link to the [rolling benchmark](https://clawdecade.com/benchmarks/ai-crawler-llms-txt-adoption/#search-crawlers). Use the dated CSV for historical counts as the benchmark and domain reports change.
+
 ## Summary Results (`n = 500`, verified Dec 12, 2026)
 
 | Sector (`n = 100` each) | Allows AI Search | Blocks AI Training | Clean Split (`Search=Yes`, `Train=Blocked`) | Serves `/llms.txt` |
